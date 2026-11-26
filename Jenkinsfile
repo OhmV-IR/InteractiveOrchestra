@@ -2,7 +2,7 @@
 // Runs on the Windows agent because the project's Wwise integration (Assets/Wwise) only ships
 // the Windows, Mac and WSA platform files: the Linux editor and Linux64/WebGL players can't
 // compile it (CS0246 AkCommunicationSettings and friends).
-// Agent image needs (windows/Dockerfile UNITY_INSTALLS): 2018.4.2f1:d6fb3630ea75:
+// Agent image needs (windows/Dockerfile UNITY_INSTALLS): 2018.4.36f1:6cd387d23174:
 // (no modules: Win64 Mono is built into the Windows editor).
 // Builds the scenes enabled in File > Build Settings for each TARGET with
 // Assets/Editor/CommandLineBuild.cs. See "Configuring a Legacy Unity Build Pipeline.docx".
@@ -23,7 +23,7 @@ pipeline {
   agent none
   environment {
     // Unity version of the project (ProjectSettings/ProjectVersion.txt)
-    UNITY_VERSION = '2018.4.2f1'
+    UNITY_VERSION = '2018.4.36f1'
     // Folder of the Unity project (the one with Assets and ProjectSettings),
     // relative to the repository root. '.' when the project is at the root.
     PROJECT_DIR = '.'
